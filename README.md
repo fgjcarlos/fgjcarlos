@@ -7,7 +7,21 @@
   <a href="https://www.linkedin.com/in/fgjcarlos"><img alt="Connect with Carlos on LinkedIn" src="assets/svg/cta.svg" width="320"></a>
 </p>
 
-I'm an industrial software developer with a background in automation and robotics. My work is getting data out of machines and into software people actually use: gateways, brokers, Node-RED platforms, HMIs and dashboards. In my own time I build open-source tools I wish the industry already had. They're below, running today.
+I'm an industrial software developer with a background in automation and robotics. I build the software between machines and the people who run them, from the HMI on the machine to the platform the business runs on. In my own time I build open-source tools I wish the industry already had; they're further down, running today.
+
+## Current work
+
+Today I build an end-to-end platform for aquaculture. The industry is specific; the architecture is universal: any operation that runs machines, collects their data and makes decisions on it needs the same four layers.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/svg/platform-mobile.svg">
+  <img alt="Current work in aquaculture: custom machine HMIs and control, edge devices, a data and business-logic platform, used by biology and production teams. Data flows up, control flows back." src="assets/svg/platform.svg" width="100%">
+</picture>
+
+- **Machines.** Machine control software and custom HMIs built in-house, not stock PLC panels.
+- **Edge.** Devices that control equipment and collect data right at the process.
+- **Platform.** One system that manages all machine and process data and holds the business logic.
+- **People.** Biologists and production teams use it every day to plan and run the operation.
 
 ## What I work on
 

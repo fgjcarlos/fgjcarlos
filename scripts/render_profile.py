@@ -95,9 +95,9 @@ def font_css():
 def doc(w, h, label, body, motion=False):
     anim = ""
     if motion:
-        anim = (".flow{stroke-dasharray:4 14;animation:f 1.2s linear infinite}"
+        anim = (".flow,.back{stroke-dasharray:4 14;animation:f 1.2s linear infinite}.back{animation-direction:reverse}"
                 "@keyframes f{to{stroke-dashoffset:-18}}"
-                "@media (prefers-reduced-motion:reduce){.flow{animation:none}}")
+                "@media (prefers-reduced-motion:reduce){.flow,.back{animation:none}}")
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(label)}">'
             f'<style>{font_css()}text{{font-family:B,"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:500;fill:{C["ink"]};font-variant-numeric:tabular-nums}}'
             f'.b{{font-weight:700}}.m{{fill:{C["ink2"]}}}.w{{fill:{C["bar_ink"]}}}{anim}</style>'
@@ -125,10 +125,10 @@ def lamp(x, y, r, on):
     return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{C["run"] if on else "none"}" stroke="{C["run"] if on else C["idle"]}" stroke-width="2"/>'
 
 
-def pipe(x1, y1, x2, y2):
+def pipe(x1, y1, x2, y2, cls="flow"):
     d = f"M{x1} {y1}L{x2} {y2}"
     return (f'<path d="{d}" stroke="{C["pipe"]}" stroke-width="3" fill="none"/>'
-            f'<path d="{d}" stroke="{C["ink"]}" stroke-width="3" fill="none" stroke-linecap="round" class="flow"/>')
+            f'<path d="{d}" stroke="{C["ink"]}" stroke-width="3" fill="none" stroke-linecap="round" class="{cls}"/>')
 
 
 def equip(x, y, w, h, tag, name, repo, on, size):
@@ -228,6 +228,43 @@ def faceplate(slug, tag, name, desc, repo, on, mobile):
     return doc(W, H, label, b)
 
 
+PLATFORM = [("M-100", "Machines", "Custom HMIs and machine control"), ("E-200", "Edge", "Control and data at the process"),
+            ("P-300", "Platform", "Data and business logic"), ("U-400", "People", "Biology and production teams")]
+
+
+def platform(mobile):
+    """Day-job architecture: machines -> edge -> platform -> people, data up and control back down."""
+    label = ("Current work in aquaculture: an end-to-end platform. Custom machine HMIs and control, edge devices, "
+             "a data and business-logic platform, used by biology and production teams. Data flows up, control flows back.")
+    legend = "DATA flows up to the platform · CONTROL flows back to the machines"
+    def box(x, y, w, h, tag, name, sub, wrap, size):
+        b = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="{C["equip"]}" stroke="{C["equip_stroke"]}" stroke-width="1.5"/>'
+        b += t(x + 14, y + size * 1.4, tag, size * 0.85, "m", spacing=1)
+        b += t(x + 14, y + size * 2.9, name, size * 1.45, "b")
+        return b + lines(x + 14, y + size * 4.3, sub, size, wrap, size * 1.3, "m")
+    if not mobile:
+        W, H, bw, bh, gap, y = 880, 250, 176, 128, 40, 66
+        x0 = (W - (4 * bw + 3 * gap)) // 2
+        b = title_bar(W, "CURRENT WORK / AQUACULTURE", "ANY INDUSTRY, SAME ARCHITECTURE", 14)
+        for i in range(3):
+            xa, xb = x0 + i * (bw + gap) + bw, x0 + (i + 1) * (bw + gap)
+            b += pipe(xa, y + 44, xb, y + 44) + pipe(xa, y + 88, xb, y + 88, "back")
+        for i, (tag, name, sub) in enumerate(PLATFORM):
+            b += box(x0 + i * (bw + gap), y, bw, bh, tag, name, sub, 19, 15)
+        b += t(W / 2, H - 24, legend, 13, "m", "middle", spacing=0.4)
+        return doc(W, H, label, b, motion=True)
+    W, bw, bh, gap, y0 = 440, 392, 88, 30, 62
+    H = y0 + 4 * (bh + gap) + 14
+    b = title_bar(W, "CURRENT WORK / AQUACULTURE", "", 15)
+    for i in range(3):
+        ya, yb = y0 + i * (bh + gap) + bh, y0 + (i + 1) * (bh + gap)
+        b += pipe(W / 2 - 22, ya, W / 2 - 22, yb) + pipe(W / 2 + 22, ya, W / 2 + 22, yb, "back")
+    for i, (tag, name, sub) in enumerate(PLATFORM):
+        b += box(24, y0 + i * (bh + gap), bw, bh, tag, name, sub, 40, 17)
+    b += t(24, H - 18, "DATA up · CONTROL back down", 15, "m", spacing=0.6)
+    return doc(W, H, label, b, motion=True)
+
+
 def cta():
     """HMI push-button linking to LinkedIn (the link itself lives in the README)."""
     W, H = 440, 72
@@ -251,7 +288,9 @@ def main():
         (out / f"{slug}.svg").write_text(faceplate(slug, tag, name, desc, repo, on, False))
         (out / f"{slug}-mobile.svg").write_text(faceplate(slug, tag, name, desc, repo, on, True))
     (out / "cta.svg").write_text(cta())
-    print(f"rendered {3 + 2 * len(UNITS)} svgs, data {data['updated']}")
+    (out / "platform.svg").write_text(platform(False))
+    (out / "platform-mobile.svg").write_text(platform(True))
+    print(f"rendered {5 + 2 * len(UNITS)} svgs, data {data['updated']}")
 
 
 if __name__ == "__main__":

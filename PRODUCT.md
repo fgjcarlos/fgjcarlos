@@ -29,6 +29,7 @@ Visitors are used to SCADA/HMI screens, P&IDs, PLC software and plant overviews.
 ## Capabilities and Constraints
 
 - Sectors: manufacturing and process industries (generic by choice; no company named, no years stated).
+- Current work (owner, 2026-12-14): builds an end-to-end platform in aquaculture: machine control and in-house custom HMIs (not stock PLC HMIs), edge devices, a data platform holding the business logic used by biologists and production staff. Present it as a universal architecture applied to aquaculture; no company named.
 - Field experience (real, without public repos): machine vision inspection, robotics/cobots, Codesys, ESP32, practical AI/LLM integrations.
 - Primary call to action: connect on LinkedIn (linkedin.com/in/fgjcarlos). Secondary: fgjcarlos.com, email fgjcarlos@gmail.com.
 - Location: Baiona, Galicia, Spain (not shown in the contact section by owner request).
