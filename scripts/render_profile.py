@@ -228,22 +228,25 @@ def faceplate(slug, tag, name, desc, repo, on, mobile):
     return doc(W, H, label, b)
 
 
-PLATFORM = [("M-100", "Machines", "Custom HMIs and machine control"), ("E-200", "Edge", "Control and data at the process"),
-            ("P-300", "Platform", "Data and business logic"), ("U-400", "People", "Biology and production teams")]
+PLATFORM = [("M-100", "Machines", "Custom HMIs, control and Sparkplug B sensors"),
+            ("E-200", "Edge", "Control and data at the process"),
+            ("P-300", "Platform", "Data, business logic and analytics"),
+            ("U-400", "People", "Biology and production teams")]
+AI_UNIT = ("A-500 · AI", "Agents · MCP", "Read-only MCP data access, chatbots and agents 24/7")
 
 
 def platform(mobile):
-    """Day-job architecture: machines -> edge -> platform -> people, data up and control back down."""
-    label = ("Current work in aquaculture: an end-to-end platform. Custom machine HMIs and control, edge devices, "
-             "a data and business-logic platform, used by biology and production teams. Data flows up, control flows back.")
-    legend = "DATA flows up to the platform · CONTROL flows back to the machines"
+    """Day-job architecture: machines -> edge -> platform -> people, data up and control back down, AI on the platform."""
+    label = ("Current work in aquaculture: an end-to-end platform. Custom machine HMIs, control and sensors over Sparkplug B, "
+             "edge devices, a data, business-logic and analytics platform used by biology and production teams, "
+             "and AI agents with read-only data access over MCP. Data flows up and feeds the operating cycle; control flows back.")
     def box(x, y, w, h, tag, name, sub, wrap, size):
         b = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="{C["equip"]}" stroke="{C["equip_stroke"]}" stroke-width="1.5"/>'
         b += t(x + 14, y + size * 1.4, tag, size * 0.85, "m", spacing=1)
         b += t(x + 14, y + size * 2.9, name, size * 1.45, "b")
         return b + lines(x + 14, y + size * 4.3, sub, size, wrap, size * 1.3, "m")
     if not mobile:
-        W, H, bw, bh, gap, y = 880, 250, 176, 128, 40, 66
+        W, H, bw, bh, gap, y = 880, 340, 176, 128, 40, 66
         x0 = (W - (4 * bw + 3 * gap)) // 2
         b = title_bar(W, "CURRENT WORK / AQUACULTURE", "ANY INDUSTRY, SAME ARCHITECTURE", 14)
         for i in range(3):
@@ -251,17 +254,21 @@ def platform(mobile):
             b += pipe(xa, y + 44, xb, y + 44) + pipe(xa, y + 88, xb, y + 88, "back")
         for i, (tag, name, sub) in enumerate(PLATFORM):
             b += box(x0 + i * (bw + gap), y, bw, bh, tag, name, sub, 19, 15)
-        b += t(W / 2, H - 24, legend, 13, "m", "middle", spacing=0.4)
+        cx, aw = x0 + 2 * (bw + gap) + bw / 2, 400
+        b += pipe(cx, y + bh, cx, y + bh + 34)
+        b += box(cx - aw / 2, y + bh + 34, aw, 76, *AI_UNIT, 60, 15)
+        b += t(W / 2, H - 20, "DATA flows up and feeds the operating cycle · CONTROL flows back to the machines", 13, "m", "middle", spacing=0.4)
         return doc(W, H, label, b, motion=True)
+    rows = PLATFORM[:3] + [AI_UNIT] + PLATFORM[3:]
     W, bw, bh, gap, y0 = 440, 392, 88, 30, 62
-    H = y0 + 4 * (bh + gap) + 14
+    H = y0 + len(rows) * (bh + gap) + 14
     b = title_bar(W, "CURRENT WORK / AQUACULTURE", "", 15)
-    for i in range(3):
+    for i in range(len(rows) - 1):
         ya, yb = y0 + i * (bh + gap) + bh, y0 + (i + 1) * (bh + gap)
         b += pipe(W / 2 - 22, ya, W / 2 - 22, yb) + pipe(W / 2 + 22, ya, W / 2 + 22, yb, "back")
-    for i, (tag, name, sub) in enumerate(PLATFORM):
-        b += box(24, y0 + i * (bh + gap), bw, bh, tag, name, sub, 40, 17)
-    b += t(24, H - 18, "DATA up · CONTROL back down", 15, "m", spacing=0.6)
+    for i, (tag, name, sub) in enumerate(rows):
+        b += box(24, y0 + i * (bh + gap), bw, bh, tag, name, sub, 52, 16)
+    b += t(24, H - 18, "DATA up and into the cycle · CONTROL back down", 15, "m", spacing=0.6)
     return doc(W, H, label, b, motion=True)
 
 

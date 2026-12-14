@@ -11,17 +11,18 @@ I'm an industrial software developer with a background in automation and robotic
 
 ## Current work
 
-Today I build an end-to-end platform for aquaculture. The industry is specific; the architecture is universal: any operation that runs machines, collects their data and makes decisions on it needs the same four layers.
+Today I build an end-to-end platform for aquaculture. The industry is specific; the architecture is universal: any operation that runs machines, collects their data and makes decisions on it needs the same layers.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/svg/platform-mobile.svg">
-  <img alt="Current work in aquaculture: custom machine HMIs and control, edge devices, a data and business-logic platform, used by biology and production teams. Data flows up, control flows back." src="assets/svg/platform.svg" width="100%">
+  <img alt="Current work in aquaculture: custom machine HMIs, control and sensors, edge devices, a data, business-logic and analytics platform used by biology and production teams, and AI agents with read-only data access over MCP." src="assets/svg/platform.svg" width="100%">
 </picture>
 
-- **Machines.** Machine control software and custom HMIs built in-house, not stock PLC panels.
+- **Machines and sensors.** Machine control software and custom HMIs built in-house, not stock PLC panels, plus sensors publishing over MQTT Sparkplug B.
 - **Edge.** Devices that control equipment and collect data right at the process.
-- **Platform.** One system that manages all machine and process data and holds the business logic.
+- **Platform.** One system that manages a large volume of machine and sensor data and holds the business logic. That data adjusts the operating cycle as it runs, and its later analysis supports biometric decisions.
 - **People.** Biologists and production teams use it every day to plan and run the operation.
+- **AI.** An MCP server gives AI read-only access to the data, and chatbots and agents stay connected 24/7.
 
 ## What I work on
 
