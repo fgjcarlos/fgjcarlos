@@ -1,13 +1,8 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img alt="Carlos Fontán, Industrial Software Developer: IT/OT, Industrial IoT, automation" src="assets/banner-light.svg" width="100%">
 </picture>
-
-<p align="center">
-  <a href="https://fgjcarlos.com"><img alt="Portfolio" src="https://img.shields.io/badge/fgjcarlos.com-0d9488?style=for-the-badge&logo=astro&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/fgjcarlos"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:fgjcarlos@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <img alt="Baiona, Galicia, Spain" src="https://img.shields.io/badge/Baiona,_Galicia-30363d?style=for-the-badge&logo=googlemaps&logoColor=white">
 </p>
 
 I build software that connects physical systems with modern web applications: industrial control, real-time data, edge deployments, APIs and dashboards. My background sits between **automation/robotics** and **full-stack development**, so I understand both the factory floor and the architecture that makes it observable, reliable and useful.
@@ -92,6 +87,10 @@ I build software that connects physical systems with modern web applications: in
 <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
 <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
 
----
+## 📫 Get in touch
 
-<p align="center"><i>Open to projects and roles in OT/IT software architecture, Industrial IoT platforms and edge applications.</i></p>
+Based in Baiona, Galicia (Spain). Open to projects and roles in OT/IT software architecture, Industrial IoT platforms and edge applications.
+
+<a href="https://fgjcarlos.com"><img alt="Portfolio: fgjcarlos.com" src="https://img.shields.io/badge/fgjcarlos.com-30363d?style=flat-square"></a>
+<a href="https://www.linkedin.com/in/fgjcarlos"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-30363d?style=flat-square"></a>
+<a href="mailto:fgjcarlos@gmail.com"><img alt="Email: fgjcarlos@gmail.com" src="https://img.shields.io/badge/fgjcarlos@gmail.com-30363d?style=flat-square"></a>
