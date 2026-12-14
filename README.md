@@ -89,7 +89,7 @@ I build software that connects physical systems with modern web applications: in
 
 ## 📫 Get in touch
 
-Based in Baiona, Galicia (Spain). Open to projects and roles in OT/IT software architecture, Industrial IoT platforms and edge applications.
+Open to projects and roles in OT/IT software architecture, Industrial IoT platforms and edge applications.
 
 <a href="https://fgjcarlos.com"><img alt="Portfolio: fgjcarlos.com" src="https://img.shields.io/badge/fgjcarlos.com-30363d?style=flat-square"></a>
 <a href="https://www.linkedin.com/in/fgjcarlos"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-30363d?style=flat-square"></a>
