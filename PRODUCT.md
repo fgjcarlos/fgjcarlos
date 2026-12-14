@@ -12,12 +12,11 @@ GitHub profile README (GitHub-flavored Markdown, sanitized HTML). Custom visuals
 
 ## Users
 
-Primary: decision makers at manufacturing and process-industry companies (plant/engineering managers, automation leads, integrators) looking for a freelance industrial software developer. They arrive from LinkedIn or a search, often on a phone, and decide in seconds whether to get in touch.
-Secondary: engineers and open-source users evaluating Carlos's Node-RED, MQTT and PLC tools.
+Recruiters, engineering managers and peers in manufacturing and process industries who want to understand Carlos's professional profile, often arriving from LinkedIn on a phone; and engineers and open-source users evaluating his Node-RED, MQTT and PLC tools. Carlos is not freelancing (owner, 2026-12-14).
 
 ## Product Purpose
 
-Win freelance and consulting work: show that Carlos connects the plant floor (PLCs, brokers, HMIs) to modern software, and prove it with working open-source tools. Success: a qualified visitor contacts him on LinkedIn.
+Showcase Carlos's professional profile and his drive to build open-source projects that help industry: he connects the plant floor (PLCs, brokers, HMIs) to modern software and proves it with working tools. Success: visitors connect on LinkedIn, try the tools, or contribute.
 
 ## Positioning
 
@@ -31,7 +30,7 @@ Visitors are used to SCADA/HMI screens, P&IDs, PLC software and plant overviews.
 
 - Sectors: manufacturing and process industries (generic by choice; no company named, no years stated).
 - Field experience (real, without public repos): machine vision inspection, robotics/cobots, Codesys, ESP32, practical AI/LLM integrations.
-- Primary call to action: LinkedIn (linkedin.com/in/fgjcarlos). Secondary: fgjcarlos.com, email fgjcarlos@gmail.com.
+- Primary call to action: connect on LinkedIn (linkedin.com/in/fgjcarlos). Secondary: fgjcarlos.com, email fgjcarlos@gmail.com.
 - Location: Baiona, Galicia, Spain (not shown in the contact section by owner request).
 - Copy language: English only.
 

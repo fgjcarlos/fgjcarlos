@@ -4,19 +4,19 @@
 </picture>
 
 <p>
-  <a href="https://www.linkedin.com/in/fgjcarlos"><img alt="Start a project with Carlos on LinkedIn" src="assets/svg/cta.svg" width="320"></a>
+  <a href="https://www.linkedin.com/in/fgjcarlos"><img alt="Connect with Carlos on LinkedIn" src="assets/svg/cta.svg" width="320"></a>
 </p>
 
-I'm an industrial software developer with a background in automation and robotics. I help manufacturing and process plants get data out of their machines and into software people actually use: gateways, brokers, Node-RED platforms, HMIs and dashboards. Everything below is my own open-source work, running today.
+I'm an industrial software developer with a background in automation and robotics. My work is getting data out of machines and into software people actually use: gateways, brokers, Node-RED platforms, HMIs and dashboards. In my own time I build open-source tools I wish the industry already had. They're below, running today.
 
-## What I build for plants
+## What I work on
 
-- **PLC to IT integration.** Get tags out of ControlLogix, CompactLogix and Codesys controllers into OPC UA, MQTT Sparkplug B and your databases.
+- **PLC to IT integration.** Get tags out of ControlLogix, CompactLogix and Codesys controllers into OPC UA, MQTT Sparkplug B and databases.
 - **MQTT infrastructure.** Brokers, topic design, users and ACLs, and the observability to know they're healthy.
 - **Node-RED platforms.** Flows, hardening, backups and settings changes with rollback.
 - **HMIs and dashboards.** Operator screens and real-time dashboards that work on the floor and on a phone.
 - **Edge deployments.** Docker on Linux and ARM gateways, close to the process.
-- **AI in operations.** Practical LLM tooling wired to your plant data, such as an MCP server for Node-RED.
+- **AI in operations.** Practical LLM tooling wired to plant data, such as an MCP server for Node-RED.
 
 ## Units in service
 
@@ -53,6 +53,6 @@ Beyond these repos I've worked hands-on with machine vision inspection, robotics
 
 ## Get in touch
 
-Have a machine, a line or a plant that needs better software? Message me on [LinkedIn](https://www.linkedin.com/in/fgjcarlos). Portfolio at [fgjcarlos.com](https://fgjcarlos.com), email [fgjcarlos@gmail.com](mailto:fgjcarlos@gmail.com).
+Working on something similar, want to try one of these tools or contribute? Message me on [LinkedIn](https://www.linkedin.com/in/fgjcarlos) or open an issue in any repo. Portfolio at [fgjcarlos.com](https://fgjcarlos.com), email [fgjcarlos@gmail.com](mailto:fgjcarlos@gmail.com).
 
 <sub>I like building useful bridges between machines, data and people.</sub>

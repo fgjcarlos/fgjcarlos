@@ -154,8 +154,8 @@ def hero(data, today, mobile):
         W, H = 880, 420
         b = title_bar(W, "FGJCARLOS / PLANT OVERVIEW", upd, 14)
         b += t(32, 102, "Carlos Fontán", 54, "b")
-        b += t(34, 138, "Industrial software developer · freelance", 22, "m")
-        b += lines(34, 180, "I connect PLCs, brokers and HMIs to the software your plant actually needs.", 20, 44, 27)
+        b += t(34, 138, "Industrial software developer · open source for industry", 22, "m")
+        b += lines(34, 180, "I connect PLCs, brokers and HMIs to modern software, and build open-source tools for the industry.", 20, 46, 27)
         chain = [("FIELD", "PLC", None), ("GW-101 · GATEWAY", "LGB", "lgb"), ("BRK-201 · MQTT", "MCM", "mcm"),
                  ("CC-301 · NODE-RED", "NRCC", "nrcc"), ("HMI-401 · HMI", "Tessera", "tessera")]
         bw, bh, gap, y = 146, 84, 30, 300
@@ -180,8 +180,8 @@ def hero(data, today, mobile):
     H = y0 + len(chain) * (bh + gap) + 30
     b = title_bar(W, "PLANT OVERVIEW", "", 15)
     b += t(24, 92, "Carlos Fontán", 44, "b")
-    b += t(25, 124, "Industrial software · freelance", 21, "m")
-    b += lines(25, 162, "I connect PLCs, brokers and HMIs to the software your plant actually needs.", 21, 36, 28)
+    b += t(25, 124, "Industrial software · open source", 21, "m")
+    b += lines(25, 162, "I connect PLCs, brokers and HMIs to modern software, and build open-source tools for the industry.", 21, 36, 28)
     for i in range(len(chain) - 1):
         b += pipe(W / 2, y0 + i * (bh + gap) + bh, W / 2, y0 + (i + 1) * (bh + gap))
     for i, (tag, name, slug) in enumerate(chain):
@@ -233,9 +233,9 @@ def cta():
     W, H = 440, 72
     b = f'<rect x="6" y="6" width="{W - 12}" height="{H - 12}" rx="4" fill="{C["bar"]}"/>'
     b += lamp(36, H / 2, 8, True)
-    b += t(56, H / 2 + 8, "START A PROJECT", 23, "b w", spacing=1.5)
+    b += t(56, H / 2 + 8, "LET'S CONNECT", 23, "b w", spacing=1.5)
     b += t(W - 26, H / 2 + 7, "on LinkedIn", 18, "w", "end")
-    return doc(W, H, "Start a project with Carlos on LinkedIn", b)
+    return doc(W, H, "Connect with Carlos on LinkedIn", b)
 
 
 def main():
