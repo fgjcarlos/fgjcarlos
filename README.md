@@ -1,96 +1,58 @@
-<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Carlos Fontán, Industrial Software Developer: IT/OT, Industrial IoT, automation" src="assets/banner-light.svg" width="100%">
+  <source media="(max-width: 600px)" srcset="assets/svg/hero-mobile.svg">
+  <img alt="Carlos Fontán, industrial software developer. Live overview of his open-source tools: PLC gateway, MQTT broker control plane, Node-RED control center, HMI builder and AI connector." src="assets/svg/hero.svg" width="100%">
 </picture>
+
+<p>
+  <a href="https://www.linkedin.com/in/fgjcarlos"><img alt="Start a project with Carlos on LinkedIn" src="assets/svg/cta.svg" width="320"></a>
 </p>
 
-I build software that connects physical systems with modern web applications: industrial control, real-time data, edge deployments, APIs and dashboards. My background sits between **automation/robotics** and **full-stack development**, so I understand both the factory floor and the architecture that makes it observable, reliable and useful.
+I'm an industrial software developer with a background in automation and robotics. I help manufacturing and process plants get data out of their machines and into software people actually use: gateways, brokers, Node-RED platforms, HMIs and dashboards. Everything below is my own open-source work, running today.
 
-## 🏭 Featured projects
+## What I build for plants
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/fgjcarlos/tessera">Tessera</a></h3>
-      Visual dashboard builder and HMI for Node-RED: drag-and-drop pages, gauges, charts, tables and forms, dark/light themes, phone layouts.
-      <br><br><code>Node-RED</code> <code>HMI</code> <code>JavaScript</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/fgjcarlos/mcm">MCM</a></h3>
-      Open source control plane for Eclipse Mosquitto: web UI, REST API, realtime observability, user/ACL management and edge-friendly deployment.
-      <br><br><code>MQTT</code> <code>Mosquitto</code> <code>Go</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/fgjcarlos/lgb">LGB</a></h3>
-      Bidirectional gateway between Rockwell ControlLogix/CompactLogix PLCs and OPC UA / MQTT Sparkplug B.
-      <br><br><code>PLC</code> <code>OPC UA</code> <code>Sparkplug B</code> <code>Go</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/fgjcarlos/nrcc">NRCC</a></h3>
-      Control center for Node-RED: safe settings changes with automatic rollback, live health, backups and users with MFA. One Go binary.
-      <br><br><code>Node-RED</code> <code>Go</code> <code>React</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/fgjcarlos/nodered-mcp">nodered-mcp</a></h3>
-      MCP server for Node-RED: exposes flows, nodes and runtime state to AI clients such as Claude, Cursor and VS Code.
-      <br><br><code>MCP</code> <code>AI/LLM</code> <code>Node-RED</code> <code>Go</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/fgjcarlos/fgjcarlos_25">Portfolio</a></h3>
-      Personal portfolio and project showcase built with Astro.
-      <br><br><code>Astro</code> <code>TypeScript</code>
-    </td>
-  </tr>
-</table>
+- **PLC to IT integration.** Get tags out of ControlLogix, CompactLogix and Codesys controllers into OPC UA, MQTT Sparkplug B and your databases.
+- **MQTT infrastructure.** Brokers, topic design, users and ACLs, and the observability to know they're healthy.
+- **Node-RED platforms.** Flows, hardening, backups and settings changes with rollback.
+- **HMIs and dashboards.** Operator screens and real-time dashboards that work on the floor and on a phone.
+- **Edge deployments.** Docker on Linux and ARM gateways, close to the process.
+- **AI in operations.** Practical LLM tooling wired to your plant data, such as an MCP server for Node-RED.
 
-## 🔧 What I work on
+## Units in service
 
-| Area | Focus |
+State, last push and release are read from the GitHub API every day.
+
+<a href="https://github.com/fgjcarlos/lgb"><picture><source media="(max-width: 600px)" srcset="assets/svg/lgb-mobile.svg"><img alt="LGB: bidirectional gateway from Rockwell ControlLogix / CompactLogix PLCs to OPC UA and MQTT Sparkplug B" src="assets/svg/lgb.svg" width="100%"></picture></a>
+
+<a href="https://github.com/fgjcarlos/mcm"><picture><source media="(max-width: 600px)" srcset="assets/svg/mcm-mobile.svg"><img alt="MCM: control plane for Eclipse Mosquitto" src="assets/svg/mcm.svg" width="100%"></picture></a>
+
+<details><summary><b>Watch MCM live traffic</b></summary><br><img alt="MCM web UI showing live MQTT traffic" src="assets/demos/mcm.gif" width="100%"></details>
+
+<a href="https://github.com/fgjcarlos/nrcc"><picture><source media="(max-width: 600px)" srcset="assets/svg/nrcc-mobile.svg"><img alt="NRCC: control center for Node-RED" src="assets/svg/nrcc.svg" width="100%"></picture></a>
+
+<details><summary><b>Watch NRCC</b></summary><br><img alt="NRCC dashboard showing Node-RED health" src="assets/demos/nrcc.gif" width="100%"></details>
+
+<a href="https://github.com/fgjcarlos/tessera"><picture><source media="(max-width: 600px)" srcset="assets/svg/tessera-mobile.svg"><img alt="Tessera: drag-and-drop dashboards and HMIs for Node-RED" src="assets/svg/tessera.svg" width="100%"></picture></a>
+
+<details><summary><b>Watch Tessera build a dashboard</b></summary><br><img alt="Tessera editor building a Node-RED dashboard" src="assets/demos/tessera.gif" width="100%"></details>
+
+<a href="https://github.com/fgjcarlos/nodered-mcp"><picture><source media="(max-width: 600px)" srcset="assets/svg/nodered-mcp-mobile.svg"><img alt="nodered-mcp: MCP server that gives AI assistants access to Node-RED" src="assets/svg/nodered-mcp.svg" width="100%"></picture></a>
+
+## Field experience
+
+Beyond these repos I've worked hands-on with machine vision inspection, robotics and cobots, Codesys PLCs, ESP32 devices and Grafana, in manufacturing and process environments.
+
+## Stack
+
+| Layer | Tools |
 |---|---|
-| **IT/OT integration** | PLCs, machines, sensors and databases connected to web platforms and operational tools |
-| **Industrial IoT & real time** | MQTT, OPC UA, WebSockets, Node-RED, telemetry and event-driven workflows |
-| **Edge & field** | Docker, Linux, ARM, ESP32 and gateways that run close to the process |
-| **Vision & automation** | Camera-based inspection, robotics and cobot experience |
-| **AI for industry** | Practical LLM integrations for industrial workflows |
+| Plant floor | PLCs (Rockwell, Codesys) · OPC UA · MQTT · Sparkplug B · Node-RED · ESP32 |
+| Backend | Go · Node.js · Express · Python · REST · WebSockets |
+| Frontend | TypeScript · React · Next.js · Astro |
+| Data & ops | PostgreSQL · MongoDB · Grafana · Docker · Linux / ARM |
 
-## 🧰 Tech stack
+## Get in touch
 
-**Industrial / OT**<br>
-<img alt="Node-RED" src="https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=nodered&logoColor=white">
-<img alt="MQTT" src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white">
-<img alt="OPC UA" src="https://img.shields.io/badge/OPC_UA-30363d?style=flat-square">
-<img alt="Sparkplug B" src="https://img.shields.io/badge/Sparkplug_B-30363d?style=flat-square">
-<img alt="PLCs" src="https://img.shields.io/badge/PLCs_·_Codesys-30363d?style=flat-square">
-<img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white">
-<img alt="ESP32" src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white">
+Have a machine, a line or a plant that needs better software? Message me on [LinkedIn](https://www.linkedin.com/in/fgjcarlos). Portfolio at [fgjcarlos.com](https://fgjcarlos.com), email [fgjcarlos@gmail.com](mailto:fgjcarlos@gmail.com).
 
-**Backend**<br>
-<img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
-<img alt="Express" src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-
-**Frontend**<br>
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-<img alt="Astro" src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white">
-
-**Data & DevOps**<br>
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-<img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-
-## 📫 Get in touch
-
-Open to projects and roles in OT/IT software architecture, Industrial IoT platforms and edge applications.
-
-<a href="https://fgjcarlos.com"><img alt="Portfolio: fgjcarlos.com" src="https://img.shields.io/badge/fgjcarlos.com-30363d?style=flat-square"></a>
-<a href="https://www.linkedin.com/in/fgjcarlos"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-30363d?style=flat-square"></a>
-<a href="mailto:fgjcarlos@gmail.com"><img alt="Email: fgjcarlos@gmail.com" src="https://img.shields.io/badge/fgjcarlos@gmail.com-30363d?style=flat-square"></a>
+<sub>I like building useful bridges between machines, data and people.</sub>
