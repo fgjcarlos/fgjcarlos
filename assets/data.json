@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "repos": {
     "lgb": {
       "stars": 0,
@@ -15,7 +15,7 @@
     },
     "nrcc": {
       "stars": 0,
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-15",
       "language": "Go",
       "release": null
     },
@@ -27,7 +27,7 @@
     },
     "nodered-mcp": {
       "stars": 0,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "language": "Go",
       "release": "v0.10.0"
     }
