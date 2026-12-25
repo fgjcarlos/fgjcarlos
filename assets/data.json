@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "repos": {
     "lgb": {
       "stars": 0,
@@ -9,7 +9,7 @@
     },
     "mcm": {
       "stars": 0,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "language": "Go",
       "release": null
     },
@@ -20,10 +20,10 @@
       "release": null
     },
     "tessera": {
-      "stars": 3,
-      "pushed": "2026-12-23",
+      "stars": 4,
+      "pushed": "2026-12-24",
       "language": "JavaScript",
-      "release": "v0.15.0"
+      "release": "v0.16.0"
     },
     "nodered-mcp": {
       "stars": 1,
