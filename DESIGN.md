@@ -1,17 +1,19 @@
 # Design
 
-World: **ISA-101 plant overview.** The profile reads like a high-performance HMI screen: a grey process panel where colour only ever means state.
+World: **a poster of the work.** Flat-colour scenes of machines, water and people, in the paint colours of a fish farm. The page is a person talking; the pictures show what they mean.
 
 ## Rules
 
-- **Panel, not theme.** Every visual is a light-grey panel (`#d9dcde`, frame `#9aa1a6`), so the same asset sits well on GitHub light and dark. No dark/light variants.
-- **Colour means state.** Green `#1f7a3a` = RUNNING (repo pushed in the last 30 days). Hollow grey `#8a9297` = IDLE. Nothing else is coloured.
-- **Ink.** Text `#1d2327`, secondary `#465057` (5.6:1 on the panel). Title bar `#2b3237` with `#eef0f1` text.
-- **Type.** Barlow Semi Condensed 500/700, embedded as base64 WOFF2 in each SVG. Tabular numerals. Small uppercase tags are tracked +1.
-- **Equipment.** Rect `#eceeef`, 1.5px `#5c656b` stroke, 3px radius. Each tool carries an ISA-style tag (GW-101, BRK-201, CC-301, HMI-401, MCP-501).
-- **Motion.** One motion only: product flow along the pipes, which stops under `prefers-reduced-motion`.
-- **Phone.** Every SVG has a `-mobile` twin (440 units wide) served through `<picture media="(max-width: 600px)">`. The minimum text is 15 units, about 11px on a 390px phone.
+- **One orange cable.** Every drawing has a cable (`#ff6a2b`) that carries data from a thing to a screen or a person. It is the signature: "useful bridges between machines, data and people".
+- **Flat shapes, three tones.** Each material has a base, a shade (`_d`) and a thin highlight (`_l`), as solid shapes. No gradients, blurs or outlines. Light comes from above left. Each picture fills its own ground, so the same file works on GitHub light and dark.
+- **Every scene has a place and a use.** Something in front, something behind, and one detail that tells the story: the hand on the open switch, the cracked part the camera frames.
+- **Palette.** Sea `#0f6470`, ink `#0b2a33`, sky `#9ed6d1` to `#fbeec4` in flat bands, hills `#5fa79c` and `#2f7f7c`, yellow `#ffc93c`, orange `#ff6a2b`, cream `#f6f7ee`. The full list is `C` in the script. Grounds change per chapter: pale wall, sea, yellow.
+- **Words stay in Markdown.** No words inside the drawings. Titles, names and links are real text in GitHub's own font.
+- **Chapters.** A heading, one picture 400 wide, two or three short paragraphs. Pictures alternate left and right on desktop and stack on a phone.
+- **Phone.** Only the hero has a `-mobile` file, a crop of the same scene. Chapter pictures carry a transparent strip at the bottom, because GitHub removes image margins.
+- **Motion.** A pulse runs along the cable and the fish drift. Both stop under `prefers-reduced-motion`.
+- **Not here.** Equipment tags, status lamps, state tables, badges, stack tables.
 
 ## Source of truth
 
-`scripts/render_profile.py` generates everything under `assets/svg/` from `assets/data.json`. Edit the script, not the SVGs.
+`scripts/draw_art.py` draws the SVGs in `assets/art/`. Edit the script, not the SVGs. `assets/art/tessera.png` is a real capture (`assets/demos/tessera.png` plus the transparent strip).

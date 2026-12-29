@@ -1,4 +1,4 @@
-name: Render profile
+name: Refresh latest release
 
 on:
   schedule:
@@ -6,17 +6,17 @@ on:
   workflow_dispatch:
   push:
     branches: [master]
-    paths: ["scripts/render_profile.py", "assets/fonts/**"]
+    paths: ["scripts/update_latest.py"]
 
 permissions:
   contents: write
 
 concurrency:
-  group: render-profile
+  group: refresh-latest
   cancel-in-progress: false
 
 jobs:
-  render:
+  refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -24,16 +24,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Render SVGs from live GitHub data
+      - name: Write the newest release into the README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/render_profile.py
+        run: python3 scripts/update_latest.py
       - name: Commit if changed
         run: |
-          git add assets/svg assets/data.json
+          git add README.md
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh live profile data"
+          git commit -m "chore: refresh latest release"
           git pull --rebase --autostash
           git push
