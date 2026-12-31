@@ -8,7 +8,7 @@
 I come from automation and robotics. Now I write software, and I like the spot where the two meet: a machine, a screen and somebody who has to decide something.
 
 <!-- latest -->
-Latest: [Tessera v0.18.1](https://github.com/fgjcarlos/tessera/releases/tag/v0.18.1), 29 December 2026
+Latest: [MCM v0.1.1](https://github.com/fgjcarlos/mcm/releases/tag/v0.1.1), 30 December 2026
 <!-- /latest -->
 
 ## At work: machines, biologists and data
